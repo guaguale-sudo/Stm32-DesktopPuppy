@@ -1,1 +1,43 @@
-.vscode/c_cpp_properties.json
+# ========== Keil MDK 编译输出 ==========
+Objects/
+Listings/
+
+# ========== Keil 工程用户配置 ==========
+*.uvguix.*
+*.uvoptx
+*.scvd
+*.iex
+
+# ========== 编译器/链接器中间文件 ==========
+*.o
+*.d
+*.crf
+*.dep
+*.map
+*.lst
+
+# ========== 最终构建产物 ==========
+*.axf
+*.hex
+*.htm
+*.lnp
+*.sct
+
+# ========== 调试配置 ==========
+DebugConfig/
+
+# ========== VS Code 配置（可保留 c_cpp_properties.json 但建议忽略） ==========
+.vscode/
+!.vscode/c_cpp_properties.json
+
+# ========== 日志/锁文件 ==========
+*.log
+*.lock
+
+# ========== 备份文件 ==========
+*.bak
+*~
+
+# ========== 系统文件 ==========
+.DS_Store
+Thumbs.db

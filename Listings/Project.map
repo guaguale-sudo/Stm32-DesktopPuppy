@@ -2364,28 +2364,28 @@ Image component sizes
 
       Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
 
-      2186        300         37         32         96      14121   bluetooth.o
+      2186        300         37         32         96      13833   bluetooth.o
          0          0          0          0          0       4564   core_cm3.o
-        96          8          0          0          0       1026   delay.o
-       272         34          0          0          0        598   face_config.o
-       584         42          0          8          0       1642   main.o
-       132         22          0          0          0     204875   misc.o
-       990         28          0          0       1024       8653   oled.o
-         0          0       9542          0          0       1523   oled_data.o
-      3060        296          0          6          0      11081   petaction.o
-       436         30          0          0          0       4287   pwm.o
-       324         60          0          0          0       3048   servo.o
-        64         26        236          0       1536        800   startup_stm32f10x_md.o
-         0          0          0          0          0       1680   stm32f10x_adc.o
-       314          0          0          0          0      12488   stm32f10x_gpio.o
-        26          0          0          0          0       3938   stm32f10x_it.o
-       276         32          0         20          0      13094   stm32f10x_rcc.o
-       896         92          0          0          0      29683   stm32f10x_tim.o
-       472          6          0          0          0      12699   stm32f10x_usart.o
-        98         18          0         20          0      45029   system_stm32f10x.o
+        96          8          0          0          0       1002   delay.o
+       272         34          0          0          0        586   face_config.o
+       584         42          0          8          0       1606   main.o
+       132         22          0          0          0     204815   misc.o
+       990         28          0          0       1024       8461   oled.o
+         0          0       9542          0          0       1487   oled_data.o
+      3060        296          0          6          0      10865   petaction.o
+       436         30          0          0          0       4191   pwm.o
+       324         60          0          0          0       2976   servo.o
+        64         26        236          0       1536        796   startup_stm32f10x_md.o
+         0          0          0          0          0       1668   stm32f10x_adc.o
+       314          0          0          0          0      12404   stm32f10x_gpio.o
+        26          0          0          0          0       3830   stm32f10x_it.o
+       276         32          0         20          0      13022   stm32f10x_rcc.o
+       896         92          0          0          0      29479   stm32f10x_tim.o
+       472          6          0          0          0      12579   stm32f10x_usart.o
+        98         18          0         20          0      44933   system_stm32f10x.o
 
     ----------------------------------------------------------------------
-     10248        994       9850         88       2656     374829   Object Totals
+     10248        994       9850         88       2656     373097   Object Totals
          0          0         32          0          0          0   (incl. Generated)
         22          0          3          2          0          0   (incl. Padding)
 
@@ -2450,8 +2450,8 @@ Image component sizes
 
       Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
 
-     12506       1106       9850         88       2752     369865   Grand Totals
-     12506       1106       9850         88       2752     369865   ELF Image Totals
+     12506       1106       9850         88       2752     368133   Grand Totals
+     12506       1106       9850         88       2752     368133   ELF Image Totals
      12506       1106       9850         88          0          0   ROM Totals
 
 ==============================================================================
